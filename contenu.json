@@ -1,0 +1,1248 @@
+{
+  "titre": "100 % coton : ce que l'étiquette ne dit pas",
+  "chapo": "De la fleur à la fiche usine : longueur de fibre, fil, tissage, grammage, finitions, labels, origine et prix. Les mots, les chiffres et les tests pour choisir et commander du coton, ou juger un vêtement en boutique et sur Vinted.",
+  "meta": "Cours · Matières · 50 min",
+  "hook": "« 100 % coton » est une phrase vraie qui ne te dit presque rien. Voici ce qu'il faut demander avant de commander.",
+  "img": "img/",
+  "photo_une": {
+    "src": "une.jpg",
+    "cap": "Une capsule de coton presque prête pour la récolte : la fibre blanche attend de sortir. Photo : Michael Bass-Deschenes, CC BY 2.0"
+  },
+  "chapitres": [
+    {
+      "titre": "Plante",
+      "accroche": "Un poil de graine, une seule cellule : tout ton tee-shirt commence là.",
+      "photo": {
+        "src": "boll.jpg",
+        "cap": "À gauche une capsule verte qui grossit, à droite la fleur rose qui l'a précédée : le coton commence par une fleur. Photo : Alabama Extension, CC0"
+      },
+      "chiffre": {
+        "v": "1 cellule",
+        "t": "c'est ce que vaut une fibre de coton : un poil unique et très allongé, collé à la graine."
+      },
+      "paras": [
+        "Le coton est un arbuste du genre Gossypium. Sa fleur rose se fane, puis une capsule verte, le boll, grossit et finit par éclater en laissant sortir un flocon blanc. Ce flocon n'est ni un fil ni un tissu : ce sont des poils de graine, comme un duvet. Chaque fibre est une seule cellule très allongée, collée à la graine.",
+        "À maturité, cette cellule meurt, se vide et sèche : elle devient un ruban aplati qui se vrille sur lui-même, avec 50 à 100 vrilles par pouce. C'est cette torsion naturelle qui permet de filer le coton, parce que les fibres s'accrochent entre elles. La fibre est faite de cellulose presque pure : plus de 90 % selon une revue scientifique, environ 95 % selon d'autres, et 99 % après lavage et blanchiment selon Cotton Incorporated. Ces chiffres ne se contredisent pas : ils ne mesurent pas le même état de la fibre.",
+        "Quatre espèces sont cultivées, mais une seule domine. Le coton upland (Gossypium hirsutum) fait plus de 90 % de la production mondiale. Le barbadense, l'espèce des fibres longues, vient loin derrière, et les deux espèces anciennes, arboreum (d'Inde et du Pakistan) et herbaceum (d'Arabie et d'Afrique australe), pèsent très peu. Le tee-shirt moyen du monde est donc fait d'upland, pas d'un coton d'exception.",
+        "Il reste à passer du champ à la balle. Après la récolte, l'égrenage sépare la fibre de la graine, puis la fibre est pressée en balles de 480 à 500 livres en moyenne, soit 218 à 227 kg. Dans la balle, le coton est comprimé au maximum : la filature doit le rouvrir, au moins 24 heures avant usage, dans une salle à température et humidité contrôlées. C'est le prix de cette fibre brute, coté en cents par livre à la Bourse d'ICE, qui sert de référence au reste de la chaîne.",
+        "Pourquoi commencer par là ? Parce que presque tout ce qui suit est déjà joué au champ. Les filatures classent d'ailleurs leurs balles selon la finesse de la fibre (le micronaire), sa résistance, sa longueur et son uniformité, sa propreté, sa couleur et sa région de culture. Une fibre courte ne deviendra jamais un fil fin et lisse, quel que soit le prix de l'usine, et le mot « coton » sur une étiquette ne dit rien de ce qu'il y avait dans la balle."
+      ],
+      "tableau": {
+        "cols": [
+          "Espèce",
+          "À retenir"
+        ],
+        "rows": [
+          [
+            "Upland (hirsutum)",
+            "Plus de 90 % du coton mondial"
+          ],
+          [
+            "Barbadense",
+            "Fibres longues : Pima, Giza, Sea Island"
+          ],
+          [
+            "Arboreum, herbaceum",
+            "Espèces anciennes, très minoritaires"
+          ]
+        ]
+      },
+      "note": "Le chiffre « 2 700 litres d'eau pour un tee-shirt » circule partout. Il vient d'un calcul de chercheurs de l'institut UNESCO-IHE pour un tee de 250 g, qui inclut une part d'eau de dilution (environ 2 340 litres sans elle). La page WWF qui le reprend ne cite pas sa source. Retiens l'ordre de grandeur, pas le chiffre précis.",
+      "citation": "Presque tout ce qui fait un bon coton se joue avant la filature.",
+      "quiz": [
+        {
+          "q": "Une fibre de coton est une seule cellule.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 0,
+          "ok": "Un poil de la graine, une cellule très allongée qui sèche en un ruban vrillé.",
+          "ko": "C'est vrai : une seule cellule allongée, qui se vrille en séchant."
+        },
+        {
+          "q": "Quelle espèce fait plus de 90 % du coton mondial ?",
+          "options": [
+            "Gossypium barbadense",
+            "Gossypium hirsutum (upland)",
+            "Gossypium arboreum"
+          ],
+          "bonne": 1,
+          "ok": "L'upland, le coton moyen de presque tous les tee-shirts et jeans.",
+          "ko": "Non : c'est l'upland (hirsutum). Le barbadense, c'est l'espèce des fibres longues, très minoritaire."
+        },
+        {
+          "q": "Que fait l'égrenage ?",
+          "options": [
+            "Il teint les fibres",
+            "Il sépare la fibre de la graine",
+            "Il tisse le tissu"
+          ],
+          "bonne": 1,
+          "ok": "L'égrenage sépare la fibre de la graine, avant la mise en balles.",
+          "ko": "Non : l'égrenage sépare la fibre de la graine. La teinture et le tissage viennent bien plus tard."
+        }
+      ]
+    },
+    {
+      "titre": "Longueur",
+      "accroche": "Plus la fibre est longue, plus le fil peut être fin, lisse et solide.",
+      "photo": {
+        "src": "fibre.jpg",
+        "cap": "Une fibre de coton au microscope électronique : un ruban aplati qui se vrille. La barre blanche mesure 5 micromètres. Photo : CSIRO, CC BY 3.0"
+      },
+      "versus": [
+        {
+          "src": "egypte.jpg",
+          "cap": "Un champ de coton en Égypte, photo d'archive de la collection Matson. Photo : Matson Collection, domaine public"
+        },
+        {
+          "src": "barbadense.jpg",
+          "cap": "Un cotonnier Gossypium barbadense, l'espèce des fibres longues (Pima, Giza, Sea Island), capsules ouvertes. Photo : TropoPiegas, CC BY-SA 4.0"
+        }
+      ],
+      "chiffre": {
+        "v": "35 mm",
+        "t": "c'est le seuil d'une fibre extra-longue dans le commerce, contre 25 à 32 mm pour l'upland."
+      },
+      "paras": [
+        "La longueur de la fibre (le staple) décide presque tout. Avec des fibres longues, on file un fil plus fin, plus régulier et plus résistant, avec moins de torsion. Avec des fibres courtes, plus de bouts de fibres dépassent du fil, qui est plus poilu et plus faible. Le coton recyclé en donne un exemple : le déchiquetage raccourcit les fibres, donc les fileurs le mélangent au coton vierge, à environ 20 % au plus.",
+        "Attention, les classes de longueur ne sont pas les mêmes partout. Cotton Incorporated range en quatre bandes : courte sous 25 mm, moyenne de 25 à 28, longue de 28 à 32, extra-longue au-delà de 32 mm. Un guide de Textile Exchange place la limite de l'extra-long à 35 mm, et l'ICAC recommande depuis 2004 le système de l'USDA comme modèle mondial, mais les seuils chiffrés diffèrent encore d'un document à l'autre. Retiens donc des ordres de grandeur plutôt que des frontières : l'upland autour de 25 à 32 mm, l'extra-long à partir de 35 mm, ce qu'on appelle ELS dans le commerce, soit 1 3/8 pouce.",
+        "Les fibres longues viennent d'une autre espèce, le barbadense. Aux États-Unis, l'upland fait 97 % de la production et le Pima, extra-long, seulement 3 %, et dans le monde il ne pèse qu'environ 1 %. Le Supima est de plus cultivé en irrigation complète, pas sous la seule pluie. C'est un coton rare et exigeant, et ça se voit au prix.",
+        "Quatre noms à connaître. Supima® est une marque déposée d'une association à but non lucratif fondée en 1954 : seuls ses licenciés peuvent l'utiliser, pour du Pima américain de plus de 36 mm de longueur moyenne. Le Giza égyptien se vend par numéro : les Giza 45, 87 et 88 sont extra-longs, les Giza 86 et 94 sont seulement longs. Le Sea Island, cultivé aux Antilles, passe pour la fibre la plus longue et la plus rare, certifiée par la WISICA.",
+        "Le mot « égyptien » ne prouve rien sans numéro de variété ni certificat. En 2016, Target a retiré des draps « Egyptian cotton » 500 fils de sa marque Fieldcrest : son fournisseur Welspun avait remplacé le coton par du non-égyptien entre août 2014 et juillet 2016. L'Égypte a produit 68 687 tonnes en 2023/24, soit moins de 0,5 % des quelque 26 millions de tonnes mondiales, et elle plafonne ses exportations à 45 000 tonnes. Avec un ordre de grandeur pareil, le nom est facile à usurper."
+      ],
+      "tableau": {
+        "cols": [
+          "Nom",
+          "Ce que ça veut dire"
+        ],
+        "rows": [
+          [
+            "Upland",
+            "25 à 32 mm, la base mondiale"
+          ],
+          [
+            "Pima",
+            "Extra-long, 35 mm et plus"
+          ],
+          [
+            "Supima®",
+            "Pima 100 % américain, sous licence"
+          ],
+          [
+            "Giza 45, 87, 88",
+            "Variétés égyptiennes extra-longues"
+          ],
+          [
+            "Giza 86, 94",
+            "Variétés longues, pas extra-longues"
+          ],
+          [
+            "Sea Island",
+            "Antilles, certifié WISICA, très rare"
+          ]
+        ]
+      },
+      "note": "Les marques annoncent que Supima est 35 à 50 % plus long et jusqu'à « deux fois » plus résistant que le coton ordinaire : ces chiffres varient et ne renvoient à aucune méthode de test. La rareté de Sea Island (0,0004 % du coton mondial, environ 150 balles par an) vient de blogs de marques de mode, pas de statistiques officielles.",
+      "citation": "Un nom ne vaut rien sans numéro de variété ni certificat.",
+      "quiz": [
+        {
+          "q": "Lequel est un coton extra-long ?",
+          "options": [
+            "Upland",
+            "Giza 45",
+            "Giza 86"
+          ],
+          "bonne": 1,
+          "ok": "Giza 45, 87 et 88 sont extra-longs. Le Giza 86 est long, l'upland est moyen.",
+          "ko": "Non : c'est le Giza 45. Le Giza 86 est long, l'upland est moyen."
+        },
+        {
+          "q": "« Coton égyptien » sur une étiquette garantit une fibre extra-longue.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : sans numéro de variété ni certificat, le mot ne prouve rien. Target l'a appris avec Welspun en 2016.",
+          "ko": "Non, c'est faux : le mot seul ne prouve rien. Il faut le numéro de variété et un certificat."
+        },
+        {
+          "q": "Supima®, c'est…",
+          "options": [
+            "Un coton égyptien",
+            "Du Pima américain sous licence",
+            "Un label bio"
+          ],
+          "bonne": 1,
+          "ok": "Du Pima cultivé aux États-Unis, sous licence de l'association Supima.",
+          "ko": "Non : Supima® est une marque déposée de Pima américain, contrôlée par une association. Ce n'est ni égyptien ni un label bio."
+        }
+      ]
+    },
+    {
+      "titre": "Fil",
+      "accroche": "Le même coton peut donner un fil rêche ou un fil presque soyeux. Tout dépend de comment on le peigne et le tord.",
+      "photo": {
+        "src": "carde.jpg",
+        "cap": "À la carde, le coton sort en un ruban épais qui tombe dans des pots : c'est l'étape avant le fil. Photo : Clem Rutter, CC BY 3.0"
+      },
+      "versus": [
+        {
+          "src": "anneau.jpg",
+          "cap": "Un métier à filer à anneaux dans un musée : chaque broche étire puis tord la fibre. Photo : Clem Rutter, CC BY 3.0"
+        },
+        {
+          "src": "rotor.jpg",
+          "cap": "L'intérieur d'une unité de filature à rotor (open-end) : les fibres tombent dans un rotor qui tourne très vite. Photo : Ikiwaner, CC BY-SA 3.0"
+        }
+      ],
+      "chiffre": {
+        "v": "150 000",
+        "t": "tours par minute au maximum pour un rotor open-end, et un poste open-end produit 8 à 10 fois plus qu'un poste à anneaux."
+      },
+      "paras": [
+        "Entre la balle et le fil, il y a une chaîne d'étapes. La carde, un cylindre garni de dents, démêle les fibres, retire les saletés et une partie des fibres trop courtes, puis les aligne un peu. Elle sort un ruban de fibres, qui est étiré avec six à huit autres rubans pour être lissé et mélangé. Le peignage est l'étape en plus : la peigneuse retire les fibres courtes, les neps (petits nœuds) et les impuretés, ce qu'on appelle les blousses.",
+        "Un fil peigné est plus régulier, plus doux, plus résistant et plus brillant qu'un fil cardé, et il se file avec moins de torsion. C'est pourquoi les fils fins sont souvent filés avec du coton peigné, selon Cotton Incorporated. Le prix à payer : une étape de plus et de la matière jetée, donc un fil plus cher. Et « peigné » n'est pas un chiffre, car il existe plusieurs degrés de peignage selon la part de blousses retirée.",
+        "Ensuite, on file. À l'anneau (ring-spun), la fibre est étirée puis tordue en continu : c'est le fil le plus fin, le plus doux et le plus solide, mais aussi le plus lent à produire et le plus cher. En open-end (rotor), il n'y a pas de mèche : les fibres tombent dans un rotor qui tourne jusqu'à 150 000 tours par minute, et un poste produit 8 à 10 fois plus qu'un poste à anneaux. Le fil est plus régulier et moins cher, mais au toucher plus dur et, à fibre égale, 10 à 30 % moins résistant.",
+        "Le compact est un ring-spun amélioré : un dispositif rassemble les fibres avant la torsion, ce qui donne un fil plus résistant, moins poilu et plus brillant. À l'inverse, un fil à anneaux ordinaire peut avoir jusqu'à 90 % de ses bouts de fibres qui dépassent de la surface, contre 25 % ou moins pour un open-end. Ne conclus pas trop vite : l'open-end est moins poilu, mais son toucher est plus dur. Le bon choix dépend de la pièce, pas d'un classement.",
+        "Reste la grosseur du fil, le titre. En coton, on utilise surtout le titre anglais Ne : le nombre d'écheveaux de 840 yards dans une livre de fil. Plus le chiffre est grand, plus le fil est fin : un Ne 20 pèse 1,5 fois plus au mètre qu'un Ne 30. Un 30/1 est un fil simple de Ne 30 ; un 40/2 est formé de deux fils de Ne 40 retordus, de la grosseur d'un 20/1 mais plus lisse et plus régulier qu'un simple."
+      ],
+      "cartes_col": "Procédé",
+      "cartes": [
+        {
+          "titre": "Cardé",
+          "lignes": [
+            [
+              "Principe",
+              "Fibres démêlées, rien retiré"
+            ],
+            [
+              "Effet sur le fil",
+              "Plus de poils et d'irrégularités"
+            ]
+          ]
+        },
+        {
+          "titre": "Peigné",
+          "lignes": [
+            [
+              "Principe",
+              "Fibres courtes et neps retirés"
+            ],
+            [
+              "Effet sur le fil",
+              "Plus régulier, doux et solide"
+            ]
+          ]
+        },
+        {
+          "titre": "Ring-spun",
+          "lignes": [
+            [
+              "Principe",
+              "Étiré puis tordu en continu"
+            ],
+            [
+              "Effet sur le fil",
+              "Le plus fin, doux et solide"
+            ]
+          ]
+        },
+        {
+          "titre": "Open-end",
+          "lignes": [
+            [
+              "Principe",
+              "Fibres déposées dans un rotor"
+            ],
+            [
+              "Effet sur le fil",
+              "Régulier, moins poilu, plus dur"
+            ]
+          ]
+        },
+        {
+          "titre": "Compact",
+          "lignes": [
+            [
+              "Principe",
+              "Ring-spun, fibres rassemblées"
+            ],
+            [
+              "Effet sur le fil",
+              "Peu de poils, plus brillant"
+            ]
+          ]
+        }
+      ],
+      "tableau": {
+        "cols": [
+          "Titre du fil",
+          "Équivalences"
+        ],
+        "rows": [
+          [
+            "Ne 20",
+            "33,9 Nm · 29,5 tex"
+          ],
+          [
+            "Ne 30",
+            "50,8 Nm · 19,7 tex"
+          ],
+          [
+            "Ne 40",
+            "67,7 Nm · 14,8 tex"
+          ],
+          [
+            "40/2",
+            "Grosseur d'un 20/1, plus régulier"
+          ]
+        ]
+      },
+      "note": "Le Nm compte les mètres par gramme, le tex les grammes par 1 000 mètres : Nm = Ne × 1,69 et tex = 590,5 divisé par Ne. Les degrés de peignage varient : demande à l'usine quel pourcentage de blousses elle retire, car « peigné » seul peut cacher un peignage léger.",
+      "citation": "Un fil se lit en trois mots : peigné ou cardé, ring ou open-end, et son titre.",
+      "quiz": [
+        {
+          "q": "Lequel est le plus fin, le plus doux et le plus solide ?",
+          "options": [
+            "Open-end cardé",
+            "Ring-spun peigné",
+            "Open-end peigné"
+          ],
+          "bonne": 1,
+          "ok": "Le ring-spun peigné : fibres courtes retirées, étirage et torsion continus.",
+          "ko": "Non : c'est le ring-spun peigné. L'open-end est plus rapide et moins cher, mais plus dur et moins résistant."
+        },
+        {
+          "q": "Un fil Ne 40 est deux fois plus fin qu'un fil Ne 20.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 0,
+          "ok": "Vrai : plus le titre est grand, plus le fil est fin. À longueur égale, un Ne 40 pèse deux fois moins qu'un Ne 20.",
+          "ko": "C'est vrai : le titre Ne compte des longueurs par livre, donc un grand chiffre veut dire un fil fin. Un Ne 40 pèse deux fois moins au mètre qu'un Ne 20."
+        },
+        {
+          "q": "Un fil noté 40/2, c'est…",
+          "options": [
+            "Un seul fil de Ne 40",
+            "Deux fils de Ne 40 retordus, de la grosseur d'un 20/1",
+            "Quarante fils de 2 mm"
+          ],
+          "bonne": 1,
+          "ok": "Deux fils de Ne 40 retordus ensemble : même grosseur qu'un 20/1, mais plus lisse et plus régulier.",
+          "ko": "Non : 40/2 veut dire deux fils de Ne 40 retordus ensemble, soit la grosseur d'un 20/1."
+        }
+      ]
+    },
+    {
+      "titre": "Tissage",
+      "accroche": "Un tee-shirt est un tricot, un jean est un tissu. Cette différence change l'élasticité, l'effilochage et le prix.",
+      "photo": {
+        "src": "simple.jpg",
+        "cap": "Le dessin d'une maille jersey : un seul fil plié en boucles, chaque boucle passée dans la précédente. Dessin : Elkagye, domaine public"
+      },
+      "versus": [
+        {
+          "src": "maille.jpg",
+          "cap": "Un tricot jersey vu de près : le fil forme des colonnes de boucles. Photo : Kawan856, CC0"
+        },
+        {
+          "src": "twill.jpg",
+          "cap": "Un sergé de coton vu de près : deux familles de fils croisées à angle droit, avec la diagonale visible. Photo : Olgierd Rudak, CC BY-SA 4.0"
+        }
+      ],
+      "chiffre": {
+        "v": "2 familles",
+        "t": "de fils dans un tissu, qui se croisent à angle droit : la chaîne dans la longueur, la trame en travers."
+      },
+      "paras": [
+        "Tissé ou tricoté ? Un tissu est fait de deux familles de fils qui se croisent à angle droit : la chaîne, dans le sens de la longueur, et la trame, en travers. Un tricot est fait d'un fil qui forme des boucles, chaque boucle passant dans la précédente. Le tissu est stable et bouge peu, alors que le tricot s'étire parce que ses boucles se déforment.",
+        "Tu les reconnais en trente secondes, sans outil. Tire dans le sens des fils : un tissé ne bouge presque pas, un tricot s'allonge. Regarde la tranche coupée : un tissé s'effiloche, un jersey simple roule sur lui-même. Sur l'endroit d'un jersey, cherche les petites colonnes de V, qui sont les mailles ; dans un tissé, tu verras un quadrillage régulier de fils que tu peux compter à la loupe.",
+        "Les mailles de coton à connaître : le jersey simple (le tee-shirt), l'interlock (deux faces lisses identiques, qui roule moins), la côte (des colonnes alternées, très élastique, pour cols et poignets) et le french terry (des boucles non grattées à l'envers). Si on gratte ces boucles, le french terry devient un molleton gratté, le fleece, en général plus lourd et destiné au froid et au sport. Le détail des molletons et des hoodies a son propre cours dans le hub.",
+        "Côté tissés, deux armures suffisent pour commencer. La toile : un fil dessus, un fil dessous, c'est la popeline des chemises. Le sergé : le fil de trame passe sous deux fils de chaîne ou plus et décale à chaque rang, ce qui dessine une diagonale, comme sur le denim, dont la chaîne est teinte en indigo et la trame écrue. Un denim à lisière auto-finie (selvedge) vient d'un métier à navette, plus étroit et plus lent qu'un métier moderne : cela dit comment il a été tissé, pas si son coton est bon.",
+        "Les fils n'ont pas les mêmes contraintes selon le cas. Dans un tissu, les fils de chaîne subissent de fortes tensions : ils doivent être solides, réguliers et peu poilus, et on les enduit d'un apprêt protecteur pendant le tissage. Les fils de trame, moins sollicités, sont moins tordus et donc plus gonflants. Un fil à tricoter n'a besoin ni d'apprêt ni d'une forte résistance : moins tordu, il donne un tricot plus doux."
+      ],
+      "tableau": {
+        "cols": [
+          "Maille",
+          "À retenir"
+        ],
+        "rows": [
+          [
+            "Jersey simple",
+            "Le tee-shirt, roule sur les bords"
+          ],
+          [
+            "Interlock",
+            "Deux faces lisses, roule moins"
+          ],
+          [
+            "Côte",
+            "Cols et poignets, très élastique"
+          ],
+          [
+            "French terry",
+            "Boucles non grattées à l'envers"
+          ],
+          [
+            "Molleton gratté",
+            "Boucles grattées : le fleece"
+          ]
+        ]
+      },
+      "note": "Le mot « fleece » seul est piégeux : chez Cotton Incorporated, c'est un tricot de coton gratté, mais dans le commerce il désigne aussi des polaires en polyester (usage de marques, non vérifié ici). Lis toujours la composition, pas le nom.",
+      "citation": "Tissé ou maille : le premier mot à écrire dans une fiche.",
+      "quiz": [
+        {
+          "q": "Un jersey de tee-shirt est un tissu tissé.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : c'est un tricot, des boucles de fil accrochées les unes aux autres.",
+          "ko": "Non, c'est faux : le jersey est un tricot. Le tissé croise deux familles de fils."
+        },
+        {
+          "q": "Quel est l'intrus ?",
+          "options": [
+            "Jersey",
+            "Interlock",
+            "Sergé"
+          ],
+          "bonne": 2,
+          "ok": "Le sergé est une armure tissée. Jersey et interlock sont des mailles.",
+          "ko": "Non : l'intrus est le sergé, une armure tissée. Jersey et interlock sont des tricots."
+        },
+        {
+          "q": "Le denim est…",
+          "options": [
+            "Une toile",
+            "Un sergé",
+            "Une maille"
+          ],
+          "bonne": 1,
+          "ok": "Un sergé de coton : chaîne indigo, trame écrue, diagonale visible.",
+          "ko": "Non : le denim est un sergé, avec sa diagonale. Son nom vient de « sergé de Nîmes »."
+        }
+      ],
+      "liste": [
+        {
+          "titre": "Dans la fiche",
+          "texte": "« Maille » ou « tissé » change le patronage, les retraits, la laize et le prix du tissu. Selon l'usine, le tissu se chiffre au kilo ou au mètre : demande-le tout de suite. Si ta fiche dit « jersey » alors que le dessin suppose un tissu qui ne s'étire pas, ni le designer ni l'usine ne parlent de la même chose."
+        }
+      ]
+    },
+    {
+      "titre": "Poids",
+      "accroche": "Un chiffre sur la fiche te dit si ton tee-shirt est fin, correct ou lourd. Et tu peux le vérifier chez toi.",
+      "photo": {
+        "src": "gsm.jpg",
+        "cap": "Un cutter à grammage (au centre) et sa balance de précision (à droite) : on découpe une pastille de tissu et on la pèse. Photo : Surya palanisami, CC0"
+      },
+      "chiffre": {
+        "v": "× 33,9",
+        "t": "pour passer des onces par yard carré aux grammes par mètre carré : 1 oz/yd² vaut 33,9 g/m²."
+      },
+      "paras": [
+        "Le grammage (GSM) est le poids d'un mètre carré de tissu, en grammes. C'est l'unité des mailles et de la plupart des fiches usine. Le denim et les toiles américaines parlent en onces par yard carré (oz/yd²) : multiplie par 33,9 pour obtenir des g/m². Un denim de 14 oz pèse donc environ 475 g/m².",
+        "Les catégories « léger, moyen, lourd » ne sont pas des normes. Printful range le Bella+Canvas 3001 (142 g/m²) parmi les légers et le Gildan 5000 (170 à 180 g/m²) parmi les moyens. Shopify place le léger entre 120 et 150 g/m², le moyen entre 150 et 180, le lourd entre 180 et 200 et le très lourd à partir de 240. Un « heavyweight » ne veut donc rien dire tant que tu n'as pas le chiffre.",
+        "Pour un denim, 11 à 14 oz est la zone courante : 373 à 475 g/m² une fois converti. À 16 oz, on est à 542 g/m². Pour un sweat, le Champion Reverse Weave, un sweat américain connu, est annoncé à 12 oz (environ 407 g/m²) en 82 % coton et 18 % polyester. Le détail des sweats se trouve dans le cours « hoodies » du hub.",
+        "Tu peux mesurer le grammage toi-même sur un échantillon : découpe un carré de 10 cm sur 10 cm, pèse-le sur une balance au centième de gramme et multiplie par 100, ce qui donne 180 g/m² pour 1,8 g. Prends au moins cinq pastilles à des endroits différents et fais la moyenne, car un tricot n'est jamais parfaitement régulier. Avec une balance de cuisine qui affiche des grammes entiers, l'erreur peut atteindre 100 g/m² : découpe plutôt 20 cm sur 20 cm et multiplie par 25. Mesure toujours le tissu fini, car le poids change après finition et lavage.",
+        "Un grammage sans tolérance ne veut rien dire. Écris dans la fiche le poids visé, la tolérance acceptée et la méthode de mesure : la norme ASTM D3776 existe pour la masse surfacique d'un tissu. Les tolérances de ±3 % ou ±5 % qui circulent dans le métier ne viennent d'aucune norme retrouvée, donc elles se négocient par écrit avec l'usine. Pèse aussi le tissu lavé : un tricot qui rétrécit gagne en grammage, puisque la même matière se concentre sur une surface plus petite."
+      ],
+      "tableau": {
+        "cols": [
+          "Pièce",
+          "Poids annoncé"
+        ],
+        "rows": [
+          [
+            "Bella+Canvas 3001",
+            "142 g/m² (4,2 oz)"
+          ],
+          [
+            "Gildan 5000",
+            "170 à 180 g/m²"
+          ],
+          [
+            "Champion Reverse Weave",
+            "12 oz, environ 407 g/m²"
+          ],
+          [
+            "Denim courant",
+            "11 à 14 oz, 373 à 475 g/m²"
+          ],
+          [
+            "Ton tee ADV échantillonné",
+            "240 g/m²"
+          ]
+        ]
+      },
+      "liste": [
+        {
+          "titre": "Ton tee ADV",
+          "texte": "Le tee échantillonné à 240 g/m² se range parmi les lourds de ces repères, loin du Gildan 5000."
+        },
+        {
+          "titre": "Ta piste hoodie",
+          "texte": "Un molleton d'environ 450 g/m² dépasse les 407 g/m² du Champion Reverse Weave."
+        },
+        {
+          "titre": "Ton jean",
+          "texte": "13 à 14 oz, c'est 440 à 475 g/m². Ces chiffres viennent de ton ancien Coton Lab : à confirmer."
+        }
+      ],
+      "note": "Les seuils « léger, moyen, lourd » sont ceux de vendeurs de textile personnalisé, aucune norme officielle ne les fixe. Wikipédia écrit 310 à 400 g pour 11 à 14 oz de denim : cette conversion est fausse en g/m², le cours a recalculé.",
+      "citation": "Un grammage n'est vrai que s'il est mesuré, avec sa tolérance.",
+      "quiz": [
+        {
+          "q": "Un denim de 14 oz pèse environ…",
+          "options": [
+            "340 g/m²",
+            "475 g/m²",
+            "610 g/m²"
+          ],
+          "bonne": 1,
+          "ok": "14 × 33,9 = environ 475 g/m².",
+          "ko": "Non : 14 oz × 33,9 donne environ 475 g/m²."
+        },
+        {
+          "q": "Une balance de cuisine qui affiche des grammes entiers suffit pour peser une pastille de 10 cm sur 10 cm.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : 1 g d'erreur sur 100 cm² fait 100 g/m². Il faut un centième de gramme, ou un carré plus grand.",
+          "ko": "Non, c'est faux : sur 100 cm², 1 g d'erreur fait 100 g/m². Il faut une balance au centième de gramme."
+        },
+        {
+          "q": "Tu pèses un carré de 10 cm sur 10 cm : 2,4 g. Le tissu fait…",
+          "options": [
+            "24 g/m²",
+            "240 g/m²",
+            "2 400 g/m²"
+          ],
+          "bonne": 1,
+          "ok": "2,4 g × 100 = 240 g/m².",
+          "ko": "Non : 100 cm² font un centième de mètre carré, donc 2,4 g × 100 = 240 g/m²."
+        }
+      ]
+    },
+    {
+      "titre": "Finition",
+      "accroche": "Entre le tissu écru et le vêtement en rayon, des bains et des machines changent le toucher, la brillance et la taille.",
+      "photo": {
+        "src": "merceris.jpg",
+        "cap": "Des bobines de fil à coudre dont l'étiquette annonce « algodón mercerizado », coton mercerisé. Photo : johannrela, CC BY 2.0"
+      },
+      "chiffre": {
+        "v": "10 %",
+        "t": "de retrait possible au premier lavage d'un jean non pré-rétréci, comme avant 1930."
+      },
+      "paras": [
+        "Le mercerisage : en 1844, l'Anglais John Mercer découvre que la soude caustique fait gonfler le coton, mais il ne dépose son brevet qu'en 1850. Sans tension, le tissu rétrécit ; en 1890, Horace Lowe règle le problème en le gardant tendu, et la fibre devient presque ronde, donc brillante. Un coton mercerisé prend des couleurs plus vives et plus durables avec moins de colorant, et il gagne en résistance. C'est le reflet soyeux des polos et des beaux fils à coudre.",
+        "Le gazage : le fil passe très vite dans une flamme qui brûle les poils qui dépassent, et sa surface devient lisse et ronde. Un coton fin, très tordu et mercerisé, souvent à longue fibre égyptienne et parfois gazé, s'appelle un fil d'Écosse, ou lisle en anglais, un nom qui vient de la ville de Lille. Gazage et mercerisage sont deux étapes différentes, qu'on peut cumuler. Le résultat se voit sur un polo : une surface nette, une brillance douce, aucun duvet.",
+        "Le pré-rétrécissement : un tissu qui n'a pas été rétréci à l'usine rétrécit chez toi. Avant 1930, un jean pouvait perdre jusqu'à 10 % au premier lavage et continuer à rétrécir pendant quelques lavages. Le procédé Sanforized, breveté par Sanford Cluett en 1930, humidifie le tissu, le comprime mécaniquement et le laisse se rétracter, ce qui laisse environ 1 % de retrait ou moins selon une référence textile, alors que Nudie Jeans conseille de prévoir environ 3 %. « Pré-rétréci » est un terme plus large que « sanforisé », et il n'est jamais garanti à zéro.",
+        "Le grattage et les enzymes : des rouleaux à picots lèvent un duvet, et le french terry gratté devient molleton. Un lavage enzymatique, ou biopolissage, utilise des cellulases qui rongent les petits poils de surface : le tissu bouloche moins. Une perte de poids de 1 à 2 % suffit à faire baisser nettement le boulochage, mais trop d'enzymes ou un traitement trop long abîme la fibre.",
+        "Le lavage et le délavage : un jean « stone washed » a été frotté avec des pierres ponces ou traité aux enzymes, et arrive avec son aspect usé. Un denim brut, jamais lavé, est rigide et se patine avec toi. Dans ton tech pack, une ligne « finition » doit dire laquelle de ces étapes tu veux, car chacune change le retrait et ajoute un coût. Si tu écris seulement « washed », l'usine choisira à ta place."
+      ],
+      "tableau": {
+        "cols": [
+          "Finition",
+          "Ce que ça change"
+        ],
+        "rows": [
+          [
+            "Mercerisé",
+            "Brillant, teinture plus vive, plus solide"
+          ],
+          [
+            "Gazé",
+            "Moins de poils, surface nette"
+          ],
+          [
+            "Sanforisé",
+            "Retrait résiduel d'environ 1 %"
+          ],
+          [
+            "Enzymé",
+            "Moins de bouloche, toucher doux"
+          ],
+          [
+            "Gratté",
+            "Duvet : molleton, flanelle"
+          ],
+          [
+            "Délavé",
+            "Aspect usé dès l'achat"
+          ]
+        ]
+      },
+      "note": "Les retraits tolérés (moins 3 % à moins 5 % pour des mailles, ±3 % pour des tissés) viennent de guides de praticiens : aucune norme universelle ne les fixe. Écris-les dans ta fiche avec la méthode de lavage, par exemple ISO 6330. La date d'invention de la sanforisation varie aussi : 1928 selon Time, 1930 selon le brevet.",
+      "citation": "Pré-rétréci n'est pas un chiffre : demande le pourcentage.",
+      "quiz": [
+        {
+          "q": "Un jean sanforisé ne rétrécit plus du tout.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : il reste environ 1 % de retrait ou moins, et Nudie Jeans conseille de prévoir environ 3 %.",
+          "ko": "Non, c'est faux : le retrait résiduel est d'environ 1 %, parfois plus. Il n'est jamais nul."
+        },
+        {
+          "q": "Le mercerisage utilise…",
+          "options": [
+            "De la soude caustique sous tension",
+            "De la vapeur sans tension",
+            "Une flamme"
+          ],
+          "bonne": 0,
+          "ok": "De la soude caustique, avec le tissu tenu tendu : la fibre gonfle, devient ronde et brillante.",
+          "ko": "Non : le mercerisage utilise de la soude caustique, avec le tissu tenu tendu. La flamme, c'est le gazage."
+        },
+        {
+          "q": "Quel est l'intrus ?",
+          "options": [
+            "Gazage",
+            "Lavage enzymatique",
+            "Grattage"
+          ],
+          "bonne": 2,
+          "ok": "Le grattage lève un duvet. Gazage et enzymes, eux, retirent les poils de surface.",
+          "ko": "Non : l'intrus est le grattage, qui lève un duvet. Le gazage brûle les poils, les enzymes les rongent."
+        }
+      ]
+    },
+    {
+      "titre": "Teinture",
+      "accroche": "Le coton boit les couleurs. Mais quand et comment il les boit décide si ton noir tient trois lavages ou trois ans.",
+      "photo": {
+        "src": "cuve.jpg",
+        "cap": "Matsubara Nobuo plonge un tissu dans une cuve d'indigo. Photo : Markmcnbowe97, CC BY-SA 4.0"
+      },
+      "versus": [
+        {
+          "src": "brut.jpg",
+          "cap": "Un jean en denim brut, neuf : indigo profond, rivets et coutures contrastées. Photo : Ajay Suresh, CC BY 2.0"
+        },
+        {
+          "src": "nids.jpg",
+          "cap": "Un denim brut après usage : l'indigo a pâli aux plis du genou en dessinant des « nids d'abeille ». Photo : Leondelrosario, CC BY-SA 3.0"
+        }
+      ],
+      "chiffre": {
+        "v": "5 notes",
+        "t": "c'est l'échelle de gris de 1 à 5 qui note la solidité d'une teinture (norme ISO 105)."
+      },
+      "paras": [
+        "Pour teindre le coton, on utilise surtout des colorants réactifs. Ils forment une liaison chimique solide, dite covalente, avec la cellulose, d'où leur excellente tenue au lavage. ICI les lance en 1956 sous le nom Procion, et ils ont été jugés supérieurs en tout point aux colorants directs et de cuve. Les colorants directs, plus simples à appliquer, tiennent moins bien au mouillé.",
+        "L'indigo du denim est un cas à part. Il se dépose surtout en surface du fil, et laisse le cœur clair. Quand le jean s'use, les couches claires apparaissent aux genoux, aux coutures et aux poches : c'est la patine, pas un défaut de teinture. La teinture en corde, mise au point en 1915 selon Wikipédia, répartit la couleur de façon uniforme sur toute la chaîne.",
+        "Le moment de la teinture change le produit. En pièce, le rouleau de tissu est teint avant la coupe, ce qui donne une couleur régulière sur toute la pièce. Sur fil, les fils sont teints avant le tissage : c'est comme ça qu'on fait les rayures, les carreaux et le vichy. Sur vêtement, la pièce cousue est plongée dans le bain : les coutures, les fils et les étiquettes prennent aussi la couleur, et l'aspect est plus vécu.",
+        "La teinture pigmentaire est une autre famille : une couche de couleur posée sur le tissu, plutôt qu'un colorant fixé dans la fibre. Elle pâlit plus vite qu'une teinture sur vêtement, surtout aux coutures, et elle est souvent plus raide à neuf, puis plus douce avec les lavages. Certains hoodies « washed » jouent exprès sur ce vieillissement, avec une couleur différente d'une pièce à l'autre. Si tu ne veux pas de cet effet, il faut l'écrire dans la fiche.",
+        "La solidité des teintes se note. Les normes ISO 105 utilisent une échelle de gris de 5 paliers, du changement très fort (1) au changement négligeable (5), avec une autre échelle pour le transfert de couleur sur un tissu voisin. On note le lavage, le frottement sec, le frottement humide et la lumière, chacun avec sa note : demande-les séparément. Il n'existe aucun seuil universel : fixe le tien dans la fiche, car une note de 4 à 5 au lavage n'a pas empêché des retours clients dans un cas d'étude Texanlab."
+      ],
+      "tableau": {
+        "cols": [
+          "Teinture",
+          "Ce que ça donne"
+        ],
+        "rows": [
+          [
+            "En pièce",
+            "Rouleau teint avant la coupe, couleur régulière"
+          ],
+          [
+            "Sur fil",
+            "Rayures et carreaux"
+          ],
+          [
+            "Sur vêtement",
+            "Coutures et étiquettes teintes aussi"
+          ],
+          [
+            "Pigmentaire",
+            "Couleur en surface, pâlit vite"
+          ],
+          [
+            "Indigo (denim)",
+            "Surface bleue, cœur du fil clair"
+          ]
+        ]
+      },
+      "note": "L'échelle de gris existe aussi en demi-points (9 paliers). La teinture sur vêtement et la teinture pigmentaire consommeraient environ trois fois plus d'eau que la teinture en pièce, selon une source du secteur : chiffre de vendeurs, à vérifier. Les sources que j'ai lues divergent aussi sur le mécanisme exact du liant des pigments.",
+      "citation": "Une couleur se choisit sur échantillon et se promet avec des notes de solidité.",
+      "quiz": [
+        {
+          "q": "Quel colorant se lie chimiquement à la cellulose du coton ?",
+          "options": [
+            "Réactif",
+            "Pigment",
+            "Direct"
+          ],
+          "bonne": 0,
+          "ok": "Le colorant réactif forme une liaison covalente avec la cellulose, d'où sa bonne tenue au lavage.",
+          "ko": "Non : c'est le colorant réactif. Le pigment reste en surface, le direct tient moins bien au mouillé."
+        },
+        {
+          "q": "Avec la teinture pigmentaire, la couleur pénètre au cœur de la fibre.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : le pigment forme une couche en surface, d'où le vieillissement visible aux plis et aux coutures.",
+          "ko": "Non, c'est faux : le pigment reste en surface, ce qui explique le look délavé qui évolue."
+        },
+        {
+          "q": "Sur l'échelle ISO 105, une note de 5 signifie…",
+          "options": [
+            "Un changement de couleur très fort",
+            "Un changement négligeable",
+            "Que le test n'a pas été fait"
+          ],
+          "bonne": 1,
+          "ok": "5 veut dire un changement négligeable. 1, un changement très fort.",
+          "ko": "Non : 5 est la meilleure note, changement négligeable. 1 est la pire."
+        }
+      ]
+    },
+    {
+      "titre": "Labels",
+      "accroche": "Bio, Better Cotton, Fairtrade, Oeko-Tex : quatre mots, quatre promesses très différentes.",
+      "chiffre": {
+        "v": "95 %",
+        "t": "de fibres bio au minimum pour le label GOTS « organic » ; 70 à 94 % pour « made with organic »."
+      },
+      "paras": [
+        "GOTS est le label qui couvre le plus de choses. Pour porter le label « organic », un produit contient au moins 95 % de fibres certifiées bio ; « made with x % organic » demande 70 à 94 %. Pour que le produit ait le label, chaque entreprise de la chaîne doit être certifiée (filature, teinture, confection), car une certification partielle ne peut pas être présentée comme celle du produit entier. GOTS inclut aussi des critères sociaux fondés sur des normes internationales.",
+        "Oeko-Tex Standard 100 est une autre promesse : il teste le produit fini pour plus de 100 substances nocives, avec des limites plus strictes pour les produits de bébé. Il ne demande ni culture bio ni audit social, et il s'applique à n'importe quelle fibre, polyester compris. Un tee Oeko-Tex peut donc être du coton conventionnel. C'est un label de sécurité chimique, pas un label d'origine.",
+        "Better Cotton (ex-BCI) n'est pas un label bio : c'est un programme qui forme les agriculteurs à de meilleures pratiques. Il a produit 5,64 millions de tonnes de coton sur 24,71 millions dans le monde en 2024-25, soit 23 %. Longtemps, il a fonctionné en bilan massique : on suit des volumes, pas le coton de ton tee-shirt, qui pouvait ne contenir aucune fibre Better Cotton. Le logo « mass balance » devait disparaître des produits avant mai 2026, et un label « BCI Cotton », réservé au coton physiquement tracé, existe depuis le 7 octobre 2025.",
+        "Fairtrade a lui aussi deux modèles. Dans le premier, le coton certifié reste séparé physiquement des autres à chaque étape ; dans le second, le « Fairtrade Sourced Cotton », la filature peut travailler en bilan massique, avec un remplacement à l'identique sous six mois. Dans les deux cas, les groupes de producteurs reçoivent le prix minimum Fairtrade et la prime. Demande donc lequel des deux s'applique à ta pièce.",
+        "Le coton bio reste minoritaire : 2,8 % de la production mondiale en 2024 selon l'ICAC. Textile Exchange estime que 34 % du coton vierge est couvert par un programme de suivi, tous labels confondus. Ce sont deux mondes : un programme qui améliore une partie de la production, et un label qui garantit une chaîne. « Durable », « responsable » ou « naturel » sans label ne prouvent rien : demande le numéro du certificat et vérifie-le auprès de l'organisme."
+      ],
+      "tableau": {
+        "cols": [
+          "Label",
+          "Ce qu'il garantit"
+        ],
+        "rows": [
+          [
+            "GOTS organic",
+            "95 % de fibres bio, chaîne certifiée"
+          ],
+          [
+            "GOTS made with organic",
+            "70 à 94 % de bio"
+          ],
+          [
+            "Better Cotton",
+            "Pratiques agricoles, bilan massique"
+          ],
+          [
+            "BCI Cotton (2025)",
+            "Coton physiquement tracé"
+          ],
+          [
+            "Fairtrade",
+            "Prix minimum et prime aux producteurs"
+          ],
+          [
+            "Oeko-Tex 100",
+            "Substances nocives du produit fini"
+          ]
+        ]
+      },
+      "note": "Les parts du coton bio et de Better Cotton varient selon les sources : le chiffre de 2,8 % pour le bio vient de l'ICAC, d'autres rapports annoncent des parts plus faibles que je n'ai pas retrouvées. L'efficacité réelle de chaque label est discutée par des audits et des études : ce cours ne tranche pas, il dit ce que chaque label promet.",
+      "citation": "Un label vaut ce que son certificat prouve : demande-le.",
+      "quiz": [
+        {
+          "q": "Pour le label GOTS « organic », il faut au moins…",
+          "options": [
+            "50 % de fibres bio",
+            "70 % de fibres bio",
+            "95 % de fibres bio"
+          ],
+          "bonne": 2,
+          "ok": "95 % pour « organic », 70 à 94 % pour « made with organic ». Et toute la chaîne doit être certifiée.",
+          "ko": "Non : 95 % pour « organic ». Les 70 à 94 % correspondent à « made with organic »."
+        },
+        {
+          "q": "Better Cotton garantit que ton tee-shirt contient du coton Better Cotton.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : en bilan massique, seuls les volumes étaient suivis. Depuis le 7 octobre 2025, un label « BCI Cotton » réservé au coton tracé physiquement existe.",
+          "ko": "Non, c'est faux : le bilan massique suit des volumes, pas le produit. Seul le label « BCI Cotton » de 2025 correspond à du coton tracé physiquement."
+        },
+        {
+          "q": "Lequel de ces labels teste le produit fini sans exiger de fibres bio ?",
+          "options": [
+            "GOTS",
+            "Oeko-Tex 100",
+            "Fairtrade"
+          ],
+          "bonne": 1,
+          "ok": "Oeko-Tex Standard 100 teste le produit fini pour plus de 100 substances nocives, sur n'importe quelle fibre.",
+          "ko": "Non : c'est Oeko-Tex 100, qui teste le produit fini. GOTS exige des fibres bio, Fairtrade parle de prix aux producteurs."
+        }
+      ]
+    },
+    {
+      "titre": "Origine",
+      "accroche": "Le coton est cultivé dans un pays, filé dans un autre, tricoté dans un troisième et cousu dans un quatrième.",
+      "photo": {
+        "src": "balles.jpg",
+        "cap": "Des balles de coton bâchées devant une égreneuse, comté de Cook (États-Unis) : la fibre voyage en balles de 480 à 500 livres. Photo : Michael Rivera, CC BY-SA 4.0"
+      },
+      "versus": [
+        {
+          "src": "bangla.jpg",
+          "cap": "Une ligne de couture dans une usine de confection au Bangladesh. Photo : Solidarity Center, CC BY 2.0"
+        },
+        {
+          "src": "portugal.jpg",
+          "cap": "Un atelier de confection au Portugal, vu d'en haut. Photo : Vicenzoquiiamaro, CC BY-SA 4.0"
+        }
+      ],
+      "chiffre": {
+        "v": "2,00 $",
+        "t": "c'est le prix départ usine d'un tee basique de 150 à 160 g/m² dans un calcul type au Bangladesh, dont 1,20 $ de tissu."
+      },
+      "paras": [
+        "Selon l'ICAC, le monde a produit environ 26 millions de tonnes de coton en 2025/26, sur environ 30 millions d'hectares. La Chine et l'Inde en font à elles deux environ 45 à 50 %, et l'Inde occupe à elle seule environ 40 % de la surface mondiale, avec des rendements bien inférieurs à la moyenne. Le classement de tête change selon les années et les sources : Chine, Inde, puis États-Unis et Brésil. Le coton voyage ensuite en balles vers les filatures.",
+        "Le tee-shirt, lui, est cousu ailleurs. En 2025, 61 % des tee-shirts importés dans l'Union européenne ont été cousus au Bangladesh. Un tee-shirt de coton importé dans l'UE valait en moyenne 16 dollars le kilo en 2025, 13 dollars quand il venait du Bangladesh. En vingt-cinq ans, ce prix a monté d'environ un quart en valeur nominale, et baissé d'environ 30 % une fois l'inflation retirée.",
+        "Un calcul type du rapport de Public Eye et de la Clean Clothes Campaign (mai 2026) montre où va l'argent. Pour un tee basique de 150 à 160 g/m², en jersey simple, une couleur, sans impression, pour 15 000 pièces, le prix départ usine (FOB) est de 2,00 $. La matière en fait 65 % (dont 1,20 $ pour le tissu tricoté et teint), la main-d'œuvre directe 12 % (0,24 $) et le bénéfice net 3 % (0,06 $). C'est un exemple établi avec des responsables d'usines du Bangladesh, pas une mesure.",
+        "Les salaires minimaux donnent une idée des écarts, sans être comparables : environ 105 $ par mois au Bangladesh, 920 € bruts par mois au Portugal en 2026 (versés 14 fois par an), 28 075 livres turques nettes par mois en Turquie en 2026. Ils changent de monnaie, de nombre de mensualités et de coût de la vie. Ils ne disent surtout rien du prix de revient d'un vêtement fini. Le même rapport estime que les salaires pèsent environ 12 % du prix d'export d'un tee-shirt du Bangladesh.",
+        "Pour une petite marque, la question n'est pas « où est-ce le moins cher ? » mais « qu'est-ce que j'achète exactement ? ». Une usine peut tricoter dans un pays, coudre dans un autre et vendre le tout sous un seul nom. Demande le pays de chaque étape : culture du coton, filature, tricotage ou tissage, teinture, confection. Ton brief au designer et à l'usine sera plus solide s'il nomme ces cinq pays."
+      ],
+      "tableau": {
+        "cols": [
+          "Repère",
+          "Chiffre"
+        ],
+        "rows": [
+          [
+            "Tee-shirts importés en UE, cousus au Bangladesh",
+            "61 % en 2025"
+          ],
+          [
+            "Part de la Turquie dans ces imports",
+            "7 % en 2025, 19 % avant"
+          ],
+          [
+            "Part de la Chine dans ces imports",
+            "5 % en 2025"
+          ],
+          [
+            "Prix moyen d'import UE (coton)",
+            "16 $ le kilo en 2025"
+          ],
+          [
+            "Prix moyen d'import depuis le Bangladesh",
+            "13 $ le kilo en 2025"
+          ]
+        ]
+      },
+      "note": "Le droit de douane de l'UE sur les tee-shirts de coton serait de 12 % (position 6109 10 00), avec des préférences à 0 % pour certains pays : chiffre relevé sur des sites tiers, à vérifier dans la base TARIC avant de budgéter. La hausse de prix de 15 à 50 % jugée nécessaire pour une production « durable » vient d'estimations de responsables d'usines : un ordre de grandeur, pas une mesure.",
+      "citation": "Un prix de tee-shirt se lit en dollars par kilo et en étapes, pays par pays.",
+      "quiz": [
+        {
+          "q": "Dans le calcul type de Public Eye, un tee de 150 à 160 g/m² sort d'usine à environ…",
+          "options": [
+            "0,60 $",
+            "2,00 $",
+            "9,00 $"
+          ],
+          "bonne": 1,
+          "ok": "2,00 $ FOB, dont 1,30 $ de matière et 0,24 $ de main-d'œuvre directe.",
+          "ko": "Non : environ 2,00 $, pour une commande de 15 000 pièces. Ce n'est qu'un exemple illustratif."
+        },
+        {
+          "q": "La main-d'œuvre directe est le premier poste de coût du tee basique dans ce calcul.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : la matière pèse 65 % du prix, la main-d'œuvre directe 12 %.",
+          "ko": "Non, c'est faux : le premier poste est la matière, 65 %, contre 12 % pour la main-d'œuvre directe."
+        },
+        {
+          "q": "Quel pays a cousu 61 % des tee-shirts importés dans l'UE en 2025 ?",
+          "options": [
+            "La Chine",
+            "La Turquie",
+            "Le Bangladesh"
+          ],
+          "bonne": 2,
+          "ok": "Le Bangladesh : 61 % des tee-shirts importés dans l'UE en 2025.",
+          "ko": "Non : c'est le Bangladesh. La Chine n'en fournit que 5 %, la Turquie 7 %."
+        }
+      ]
+    },
+    {
+      "titre": "Pièges",
+      "accroche": "« 100 % coton » est une phrase vraie qui ne te dit presque rien.",
+      "chiffre": {
+        "v": "2 %",
+        "t": "de fibres étrangères tolérées en UE dans un produit étiqueté « 100 % », si c'est techniquement inévitable."
+      },
+      "paras": [
+        "Ce que dit « 100 % coton » : le produit est fait uniquement de coton. Dans l'Union européenne, le règlement 1007/2011, adopté en 2011 et applicable depuis mai 2012, réserve « 100 % », « pur » et « tout » aux produits composés exclusivement de la même fibre. Il tolère jusqu'à 2 % de fibres étrangères en poids si c'est techniquement inévitable et pas ajouté de façon routinière. Les fibres décoratives visibles, jusqu'à 7 % du produit fini, ne comptent pas dans le calcul.",
+        "Ce qu'il ne dit pas : la longueur de la fibre, le type de fil (cardé ou peigné, ring ou open-end), le grammage, le pays de culture, la teinture, le retrait. Un tee « 100 % coton » à 120 g/m² en fil cardé et un autre à 240 g/m² en fil peigné affichent exactement la même ligne. Et dès qu'une autre fibre apparaît dans la composition, même à 5 %, le mot « 100 % » n'a plus le droit d'y figurer. Le mot ne classe rien : ce sont le poids, le fil et la fiche qui classent.",
+        "Au Japon, l'étiquette de composition (混用率) suit la même logique avec une marge différente, dans un règlement modifié fin 2024. Le caractère à repérer est 綿, qui veut dire coton, suivi du pourcentage. Pour une mention 100 %, la tolérance est de moins 1 % pour les fibres autres que la laine. Le Centre national des consommateurs a pourtant testé un pyjama étiqueté 綿100 % dont la composition dépassait nettement cette tolérance.",
+        "Les mots qui ressemblent à une garantie et n'en sont pas. « Coton égyptien » sans numéro de variété ni certificat : c'est le scandale Welspun-Target de 2016. « Pima » seul : une société d'analyse ADN, Applied DNA Sciences, a affirmé que 83 % de produits « 100 % Pima » testés contenaient d'autres cotons, mais elle vend ce test, donc la source n'est pas neutre. « Peigné », « premium », « long staple » sans fiche : des mots de vente, pas des mesures.",
+        "Dernier piège, les promesses vagues. « Éco », « naturel », « responsable », « durable » : sans label ni certificat, ce sont des adjectifs, pas des preuves. Même un vrai label se vérifie : numéro de certificat, date de validité, nom du fournisseur. Et quand la pièce vient d'un vendeur sur Vinted, la seule preuve que tu as est l'étiquette de composition : demande-la en photo."
+      ],
+      "tableau": {
+        "cols": [
+          "Ce que tu lis",
+          "Ce que ça prouve"
+        ],
+        "rows": [
+          [
+            "« 100 % coton »",
+            "Rien que du coton, 2 % de tolérance en UE"
+          ],
+          [
+            "« Coton égyptien »",
+            "Rien sans variété ni certificat"
+          ],
+          [
+            "« Pima »",
+            "Fibre longue possible, à vérifier"
+          ],
+          [
+            "« Supima® »",
+            "Pima américain, sous licence"
+          ],
+          [
+            "« Peigné »",
+            "Fibres courtes retirées, degré inconnu"
+          ],
+          [
+            "« Bio » sans certificat",
+            "Rien"
+          ]
+        ]
+      },
+      "note": "Le chiffre de 83 % de produits « Pima » douteux est cité par Textile World en 2017 d'après Applied DNA Sciences, une société qui vend des tests de traçabilité : je ne l'ai pas vérifié de façon indépendante. Le texte du règlement 1007/2011 a été lu sur la copie britannique de legislation.gov.uk, à rouvrir sur EUR-Lex.",
+      "citation": "« 100 % coton » dit la matière, rien de plus.",
+      "quiz": [
+        {
+          "q": "« 100 % coton » garantit un coton de qualité.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : cela dit seulement qu'il n'y a que du coton. Fibre, fil, poids, finitions restent inconnus.",
+          "ko": "Non, c'est faux : « 100 % coton » ne dit rien de la qualité. Il dit seulement que la composition est du coton."
+        },
+        {
+          "q": "Lequel de ces éléments est une mesure, pas un mot de vente ?",
+          "options": [
+            "Premium",
+            "Grammage 240 g/m²",
+            "Luxe"
+          ],
+          "bonne": 1,
+          "ok": "Un grammage en g/m² se mesure et se vérifie. « Premium » et « luxe » ne se mesurent pas.",
+          "ko": "Non : seul le grammage de 240 g/m² se mesure. « Premium » et « luxe » sont des mots de vente."
+        },
+        {
+          "q": "En UE, un produit étiqueté « 100 % coton » peut contenir au plus…",
+          "options": [
+            "0 % d'autre fibre",
+            "2 % de fibres étrangères inévitables",
+            "10 % de polyester"
+          ],
+          "bonne": 1,
+          "ok": "Jusqu'à 2 % en poids de fibres étrangères, si c'est techniquement inévitable.",
+          "ko": "Non : la tolérance est de 2 % de fibres étrangères, uniquement si c'est techniquement inévitable."
+        }
+      ]
+    },
+    {
+      "titre": "Fiche",
+      "accroche": "Une fiche matière tient en dix lignes. Si une manque, tu paies pour deviner.",
+      "photo": {
+        "src": "echantillons.jpg",
+        "cap": "Une lettre française de la fin du XVIIIe ou du début du XIXe siècle avec un échantillon de tissu collé : commander sur échantillon, c'est très ancien. Photo : Metropolitan Museum of Art, CC0"
+      },
+      "chiffre": {
+        "v": "10 lignes",
+        "t": "pour une ligne matière complète : composition, construction, fil, poids, laize, finition, retrait, solidité, boulochage, tolérances."
+      },
+      "paras": [
+        "Le tech pack est le dossier technique d'une pièce : dessin à plat, mesures par taille avec tolérances, accessoires, coutures, étiquettes, emballage, et la fiche matière. Les usines le lisent avant de donner un prix. Une fiche vague reçoit un devis vague, que tu ne pourras pas comparer à un autre devis. Voilà pourquoi la ligne matière mérite autant de soin que le dessin.",
+        "Ligne par ligne : la composition (« 100 % coton », avec les réserves du chapitre précédent), la construction (single jersey, interlock, french terry, sergé), le fil (son titre, peigné ou cardé, ring-spun ou open-end, par exemple 20/1 combed ring-spun) et le poids en g/m², avec sa tolérance, mesuré sur tissu fini. Ces quatre lignes décrivent le tissu lui-même. Si l'une manque, deux usines peuvent te proposer deux tissus différents sous le même nom.",
+        "La suite décrit comment le tissu a été travaillé. La laize est la largeur utile du rouleau, qui change le métrage nécessaire par pièce et donc le coût. La finition dit si le tissu est mercerisé, enzymé, gratté ou sanforisé. Le retrait se note en pourcentage en longueur et en largeur, après un lavage défini par sa température, sa norme et son nombre de cycles.",
+        "Les deux dernières lignes disent comment le tissu va vieillir. La solidité des teintes s'exprime en notes ISO 105 au lavage et au frottement sec et humide, chacune avec sa note. Le boulochage s'exprime en une note de 1 (fort) à 5 (aucun), par la méthode Martindale (ISO 12945-2). Sans ces deux notes, tu ne sauras pas si la pièce bouloche ou déteint avant de l'avoir portée, et l'usine non plus.",
+        "Ajoute les deux lignes que les fiches oublient : le retrait après trois lavages à 40 °C avec le chiffre toléré, et un échantillon réel pesé à la réception. Les tolérances ne sont pas normalisées : moins 3 à moins 5 % se rencontre pour des mailles, ±3 % pour des tissés selon des guides de praticiens. C'est donc à toi de les fixer, et à l'usine de les accepter par écrit. Garde ensuite l'échantillon : il sert de référence si le lot livré diffère."
+      ],
+      "tableau": {
+        "cols": [
+          "Ligne de la fiche",
+          "Exemple à adapter"
+        ],
+        "rows": [
+          [
+            "Composition",
+            "100 % coton"
+          ],
+          [
+            "Construction",
+            "Single jersey"
+          ],
+          [
+            "Fil",
+            "20/1 combed ring-spun"
+          ],
+          [
+            "Poids",
+            "Un chiffre en g/m² et sa tolérance"
+          ],
+          [
+            "Retrait",
+            "Maximum en longueur et en largeur, après 3 lavages à 40 °C"
+          ],
+          [
+            "Solidité des teintes",
+            "Notes ISO 105, lavage et frottement"
+          ],
+          [
+            "Boulochage",
+            "Note de 1 à 5, méthode Martindale"
+          ]
+        ]
+      },
+      "liste": [
+        {
+          "titre": "Un oz mal converti",
+          "texte": "14 oz font environ 475 g/m², pas 350. Vérifie toujours : oz × 33,9."
+        },
+        {
+          "titre": "Un fil cardé open-end qui promet un toucher peigné",
+          "texte": "Les deux ne vont pas ensemble : demande quel fil est vraiment utilisé."
+        },
+        {
+          "titre": "Un interlock à une seule face lisse",
+          "texte": "L'interlock a deux faces lisses identiques. Une seule face lisse décrit un jersey."
+        },
+        {
+          "titre": "Un Supima cultivé en Égypte",
+          "texte": "Supima est du Pima américain : soit c'est du Giza, soit la ligne est fausse."
+        },
+        {
+          "titre": "Une ligne qui en contredit une autre",
+          "texte": "C'est souvent un document copié-collé : demande un échantillon pesé et mesuré."
+        }
+      ],
+      "note": "Les 10 lignes de ce chapitre sont une proposition de structure, pas une norme : chaque marque a sa fiche. Les chiffres dans les exemples sont à adapter, et les repères d'usine (MOQ, prix au mètre ou au kilo) doivent venir de ton usine, pas d'ici.",
+      "citation": "Une ligne qui manque, c'est un devis qui devine.",
+      "quiz": [
+        {
+          "q": "Quelle ligne d'une fiche est incohérente ?",
+          "options": [
+            "Interlock : deux faces lisses identiques",
+            "Supima® cultivé en Égypte",
+            "Single jersey : endroit lisse, envers à boucles"
+          ],
+          "bonne": 1,
+          "ok": "Supima® est du Pima cultivé aux États-Unis : « cultivé en Égypte » est contradictoire.",
+          "ko": "Non : l'incohérence est « Supima® cultivé en Égypte ». Supima est du Pima américain."
+        },
+        {
+          "q": "14 oz/yd², c'est environ 350 g/m².",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : 14 × 33,9 donne environ 475 g/m².",
+          "ko": "Non, c'est faux : 14 oz font environ 475 g/m². Un 350 g/m² est une erreur de conversion."
+        },
+        {
+          "q": "Pour juger le poids d'un échantillon, mieux vaut mesurer le tissu…",
+          "options": [
+            "Écru, avant finition",
+            "Fini, après finition",
+            "Avant tricotage"
+          ],
+          "bonne": 1,
+          "ok": "Fini : le poids change après finition et lavage, et c'est le tissu fini que tu vas porter.",
+          "ko": "Non : mesure le tissu fini, car le poids change après finition et lavage."
+        }
+      ]
+    },
+    {
+      "titre": "Test",
+      "accroche": "Cinq gestes de moins d'une minute chacun, en boutique ou sur une annonce Vinted.",
+      "chiffre": {
+        "v": "5 gestes",
+        "t": "à faire avant de payer : étiquette, lumière, étirement, frottement, coutures."
+      },
+      "paras": [
+        "Ces gestes sont des réflexes de contrôle, pas des essais normalisés. Ils servent à éliminer les pièces douteuses, pas à certifier une matière. Chacun cible un chiffre de ta fiche : la lumière parle de la densité, l'étirement du retour de forme, le frottement du fil, les coutures de la confection. Un seul geste s'appuie sur une source, le test à la flamme, et je le signale quand on y arrive.",
+        "En boutique, tu peux toucher. Sur Vinted, tu dois demander : la photo de l'étiquette de composition, une photo de l'intérieur sous une lampe, et une photo des zones de frottement, c'est-à-dire sous les bras, à l'entrejambe et aux poignets. Au Japon, le réflexe est le même : cherche 綿 sur l'étiquette, souvent suivi de 100 %, et photographie-la pour la comparer plus tard à ta fiche. Une annonce sans étiquette lisible est déjà une information.",
+        "Le test à la flamme existe pour identifier une fibre. Le coton s'enflamme vite, brûle avec une flamme régulière, continue de rougeoyer et laisse une cendre grise légère qui s'effrite, alors que le polyester fond et laisse une perle dure. Mais il faut un petit échantillon, de l'eau à portée de main, et il est trompeur sur les mélanges. Pas en boutique, pas sur Vinted : réserve-le à un échantillon reçu de l'usine.",
+        "Pour un denim brut, frotte un coin humide avec un tissu blanc : beaucoup de bruts dégorgent de l'indigo, ce qui est normal mais tache les meubles clairs. Un brut raide à neuf n'est pas un défaut, c'est son état normal avant d'avoir été porté. Pour un tricot, tire sur le col ou le poignet et regarde s'il revient en place. Un tricot qui ne revient pas va se détendre dès les premiers lavages.",
+        "Après l'achat, un test que seuls les chiffres peuvent faire : pèse la pièce, mesure-la avant puis après un lavage défini, et note les écarts dans un tableau. Écris à côté le prix payé et le grammage annoncé : au bout de quelques pièces, tu sauras quel prix correspond à quel poids. Si tu prépares tes pièces ADV, c'est le même geste que dans la fiche usine : ton tableau devient ton échantillon de contrôle. Il te servira aussi à briefer un designer avec des chiffres vus, pas seulement lus."
+      ],
+      "etapes": [
+        {
+          "titre": "L'étiquette",
+          "texte": "Lis la composition (100 % coton ?), le pays de fabrication et les consignes de lavage, puis prends-la en photo. Au Japon, cherche 綿 suivi de 100 %. Sur Vinted : demande la photo de l'étiquette avant tout le reste."
+        },
+        {
+          "titre": "La lumière",
+          "texte": "Mets le tissu devant une lampe ou une fenêtre. Un tricot qui laisse passer beaucoup de lumière a des mailles lâches ou un fil fin. Compare deux pièces à la même lumière. Sur Vinted : demande une photo à contre-jour."
+        },
+        {
+          "titre": "L'étirement",
+          "texte": "Tire sur 10 cm de tissu, compte jusqu'à cinq, relâche. Un jersey doit reprendre sa forme, un col ou un poignet qui reste mou se détendra vite. Sur Vinted : demande une photo du col posé à plat."
+        },
+        {
+          "titre": "Le frottement",
+          "texte": "Frotte le tissu entre tes doigts et passe le pouce sous les bras ou à l'entrejambe. Des petites boules ou un duvet épais indiquent un fil qui bouloche. Sur Vinted : demande une photo de ces zones."
+        },
+        {
+          "titre": "Les coutures",
+          "texte": "Retourne l'ourlet et regarde les points : réguliers, sans fil qui dépasse. Tire doucement sur une couture, elle ne doit pas bâiller. Pose la pièce à plat : les coutures de côté doivent rester droites, pas vriller. Sur Vinted : demande une photo de l'intérieur."
+        }
+      ],
+      "note": "Aucun de ces gestes n'est un test normalisé : ils éliminent, ils ne mesurent pas. Le test à la flamme, lui, vient du Museum of Fine Arts de Boston (CAMEO) : il n'est pas concluant seul et il est dangereux pour un débutant, donc à ne faire qu'avec un fil d'ourlet, de l'eau à côté et sans synthétique inconnu à proximité.",
+      "citation": "Un test en boutique élimine : il ne certifie pas.",
+      "quiz": [
+        {
+          "q": "Le polyester brûle comme le coton et laisse la même cendre.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : le polyester fond et laisse une perle dure. Le coton rougeoie et laisse une cendre grise légère.",
+          "ko": "Non, c'est faux : le polyester fond en laissant une perle dure, le coton laisse une cendre grise légère."
+        },
+        {
+          "q": "Sur Vinted, quelle est la première photo à demander ?",
+          "options": [
+            "La boîte d'origine",
+            "L'étiquette de composition",
+            "Le ticket de caisse"
+          ],
+          "bonne": 1,
+          "ok": "L'étiquette de composition : c'est la seule preuve écrite sur la matière.",
+          "ko": "Non : l'étiquette de composition, la seule trace écrite de la matière."
+        },
+        {
+          "q": "Quel geste ne se fait pas en boutique ?",
+          "options": [
+            "Tirer sur le tissu",
+            "Test à la flamme",
+            "Frotter entre les doigts"
+          ],
+          "bonne": 1,
+          "ok": "La flamme ne se fait que sur un petit échantillon, avec de l'eau à côté, jamais en boutique.",
+          "ko": "Non : c'est le test à la flamme, réservé à un petit échantillon hors boutique."
+        }
+      ]
+    },
+    {
+      "titre": "Prix",
+      "accroche": "Un tee-shirt peut sortir d'usine à 2 dollars ou se vendre 150 euros. Ces chiffres sont des repères, pas des verdicts.",
+      "chiffre": {
+        "v": "19,90 €",
+        "t": "c'est le prix d'un tee 100 % coton Supima® chez Uniqlo France le 30/11/2026, contre 85 € pour un tee Merz b. Schwanen chez un revendeur."
+      },
+      "paras": [
+        "Un prix se lit comme une fiche. À la sortie d'usine, le calcul type de Public Eye donne 2,00 $ pour un tee de 150 à 160 g/m², dont 65 % de matière. Le coton lui-même pèse peu dans ce prix : avec le coton à 84 cents la livre le 27 novembre 2026, soit environ 1,86 $ le kilo, les 200 g de fibre d'un tee valent environ 0,37 $. Le reste, c'est le fil, le tricotage, la teinture, la couture, la logistique et les marges.",
+        "En magasin, voici des repères en euros TTC relevés le 30 novembre 2026. Uniqlo France vend un tee 100 % coton Supima® à 19,90 € et son tee à jersey épais « U » à 14,90 €, barré 19,90 €, avec un plus bas prix des 30 derniers jours à 12,90 €. Chez le revendeur Care of Carl*, le tee Merz b. Schwanen « 1950s Classic Loopwheeled » est à 85 € et le « Relaxed Fit Loopwheeled » à 110 €, tous deux 100 % coton bio, fabriqués en Allemagne. Ces prix ne disent pas lequel est meilleur : ils disent ce que le marché demande pour des matières et des fabrications différentes.",
+        "Pour le sweat, un repère japonais, puisque tu achètes au Japon. Le site officiel Loopwheeler affichait le 30 novembre 2026 un zip hoodie « LW323 » à 35 200 ¥, en coton 100 %, tricoté sur une machine circulaire à grande jauge dite tsuriami (loopback). Le site précise que les taxes sont calculées à la caisse : vérifie ce qui est inclus avant de comparer avec un prix français. Un zip hoodie n'est pas un tee : ne le compare pas aux prix du tableau, regarde seulement ce que le fabricant dit de son tissu.",
+        "Sur Vinted, le prix d'occasion d'une pièce se juge par rapport à son prix neuf et à son état, pas à la matière annoncée. Un tee « 100 % coton » cher peut être léger et cardé, un tee bon marché peut être lourd et peigné. Demande le grammage et l'étiquette, puis compare avec le prix neuf du même modèle, relevé le même jour si possible.",
+        "Ton prix de revient réel se calcule avec tes devis : fabrication, transport, droits de douane (voir la note du chapitre Origine), TVA, marge. Ce cours ne donne aucun multiplicateur type, car aucune source solide n'en fixe un. Mets tes chiffres dans un tableur, ligne par ligne, avec la date et le fournisseur de chacun. Garde aussi la date de chaque prix : le coton, les taxes et les promotions bougent d'une semaine à l'autre."
+      ],
+      "tableau": {
+        "cols": [
+          "Pièce (relevé du 30/11/2026)",
+          "Prix"
+        ],
+        "rows": [
+          [
+            "Calcul type d'un tee départ usine",
+            "2,00 $ FOB"
+          ],
+          [
+            "Tee jersey épais « U », Uniqlo France",
+            "14,90 € (barré 19,90 €)"
+          ],
+          [
+            "Tee 100 % coton Supima®, Uniqlo France",
+            "19,90 €"
+          ],
+          [
+            "Tee 1950s Classic, Merz b. Schwanen*",
+            "85 €"
+          ],
+          [
+            "Tee Relaxed Fit, Merz b. Schwanen*",
+            "110 €"
+          ],
+          [
+            "Zip hoodie LW323, Loopwheeler",
+            "35 200 ¥"
+          ]
+        ]
+      },
+      "note": "* Revendeur Care of Carl. Prix relevés le 30/11/2026, en pleine période de Black Friday : ils changent d'un jour à l'autre. Les poids des tee Merz b. Schwanen et du zip hoodie LW323 ne sont pas indiqués sur les pages consultées, donc impossible de comparer au gramme. Le coton ICE est un cours de bourse volatil : 84 cents la livre le 27/11/2026, environ 78 cents le 9/11/2026.",
+      "citation": "Un prix est un repère : il ne dit ni la matière ni la fabrication.",
+      "quiz": [
+        {
+          "q": "Chez Uniqlo France le 30/11/2026, un tee 100 % coton Supima® coûte environ…",
+          "options": [
+            "6,90 €",
+            "19,90 €",
+            "59 €"
+          ],
+          "bonne": 1,
+          "ok": "19,90 € sur le site officiel d'Uniqlo France le 30/11/2026.",
+          "ko": "Non : 19,90 € le 30/11/2026. Un tee Merz b. Schwanen chez un revendeur est à 85 €."
+        },
+        {
+          "q": "Les 200 g de coton brut d'un tee valent environ…",
+          "options": [
+            "0,04 $",
+            "0,37 $",
+            "3,70 $"
+          ],
+          "bonne": 1,
+          "ok": "84 cents la livre font environ 1,86 $ le kilo, donc environ 0,37 $ pour 200 g de fibre.",
+          "ko": "Non : environ 0,37 $. 84 cents la livre donnent 1,86 $ le kilo, et 200 g n'en sont qu'un cinquième."
+        },
+        {
+          "q": "Un prix élevé prouve une meilleure matière.",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "bonne": 1,
+          "ok": "Faux : un prix mélange matière, fabrication, marque et marge. Seuls la fiche et les tests parlent de la matière.",
+          "ko": "Non, c'est faux : le prix ne dit ni la matière ni la fabrication. Demande la fiche."
+        }
+      ]
+    }
+  ],
+  "credits_titre": "Sources : USDA ERS, Cotton Incorporated (ISP 1006, TRI 1004, fiches fibre et longueur), ICAC, Textile Exchange, Public Eye et Clean Clothes Campaign (Squeezed Dry, mai 2026), GOTS, Better Cotton, Fairtrade, règlement (UE) 1007/2011, Agence japonaise de la consommation, Target (2016), Textile World (Supima), Britannica et CAMEO (mercerisage, essai à la flamme), Nudie Jeans (sanforisation), Wikipédia (denim, lisle), Uniqlo France, Care of Carl, Loopwheeler, ASTM, ISO. Les faits, les contradictions, les incertains et les liens sont dans <a href=\"https://github.com/damienrsl/cours-coton/blob/main/recherche.md\">recherche.md sur GitHub</a>. Retour au <a href=\"https://damienrsl.github.io/cours-vetement/\">hub du cours</a>. Photos Wikimedia Commons, créditées sous chaque image.",
+  "credits": []
+}
